@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Members Area - 6 大 AI 工具直接用</title>
-<meta name="description" content="6 大系统在线工具 + 教程 + 模板，终身更新 + 30 天成果承诺">
+<title>会员中心 - 5 个 AI 系统工具直接用</title>
+<meta name="description" content="5 个 AI 系统在线工具 + 教程 + 交付模板，终身更新 + 30 天答疑与首次接单诊断">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.6; color: #1a1a1a; background: #fafafa; }
@@ -12,7 +12,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
 .topbar-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 .topbar h1 { font-size: 1.05rem; font-weight: 700; }
 .topbar .order { background: rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 12px; font-size: 0.75rem; font-family: monospace; }
-.topbar .refund-tag { background: #10b981; padding: 4px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
+.topbar .support-tag { background: #10b981; padding: 4px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
 .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
 
 .hero { background: white; border-radius: 12px; padding: 24px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
@@ -37,7 +37,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
 .modal-bg.open { display: flex; align-items: flex-start; justify-content: center; }
 .modal { background: white; border-radius: 16px; max-width: 800px; width: 100%; margin: 40px auto; padding: 32px; max-height: calc(100vh - 80px); overflow-y: auto; }
 .modal h2 { font-size: 1.4rem; margin-bottom: 8px; }
-.modal .close { float: right; background: #f3f4f6; border: none; width: 32px; height: 32px; border-radius: 50%; font-size: 1.2rem; cursor: pointer; }
+.modal .close { float: right; background: #f3f4f6; border: none; width: 32px; height: 32px; border-radius: 50%; font-size: 1.2rem; cursor: none; }
 .input-group { margin: 14px 0; }
 .input-group label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 0.9rem; }
 .input-group input, .input-group textarea, .input-group select { width: 100%; padding: 11px 14px; border: 2px solid #e5e7eb; border-radius: 8px; font-size: 0.95rem; font-family: inherit; }
@@ -64,10 +64,10 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
 .faq-item.open .answer { display: block; }
 .faq-item.open h4::after { content: '-'; }
 
-.refund-box { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border: 2px dashed #f59e0b; border-radius: 12px; padding: 20px; text-align: center; margin: 16px 0; }
-.refund-box h3 { color: #92400e; margin-bottom: 6px; }
-.refund-box p { color: #78350f; margin-bottom: 10px; }
-.refund-box a { display: inline-block; background: #f59e0b; color: white; padding: 10px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.support-box { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border: 2px dashed #f59e0b; border-radius: 12px; padding: 20px; text-align: center; margin: 16px 0; }
+.support-box h3 { color: #92400e; margin-bottom: 6px; }
+.support-box p { color: #78350f; margin-bottom: 10px; }
+.support-box a { display: inline-block; background: #f59e0b; color: white; padding: 10px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; }
 
 .upgrade-box { background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); color: white; border-radius: 12px; padding: 24px; text-align: center; margin: 16px 0; }
 .upgrade-box h3 { color: #f59e0b; margin-bottom: 6px; }
@@ -79,16 +79,16 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
 
 <div class="topbar">
   <div class="topbar-inner">
-    <h1>🚀 AI Money Kit · 6 大工具</h1>
+    <h1>🚀 AI Money Kit · 5 大工具</h1>
     <span class="order" id="orderTag">订单: -</span>
-    <span class="refund-tag">🎯 30 天成果承诺</span>
+    <span class="support-tag">🎯 30 天答疑 + 首次接单诊断</span>
   </div>
 </div>
 
 <div class="container">
   <div class="hero">
     <h2>👋 欢迎</h2>
-    <p>6 大 AI 工具已开放，<strong>不需要等任何人</strong>，点开就用</p>
+    <p>5 个 AI 系统工具已开放，<strong>不需要等任何人</strong>，点开就用</p>
     <div class="steps">
       <strong>🎯 3 步跑通 1 单：</strong>
       ① 点下面任一工具 → 填表 → 出结果 (5 分钟)
@@ -97,52 +97,45 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
     </div>
   </div>
 
-  <!-- 5 大工具 -->
+  <!-- 5 个系统工具 -->
   <div class="section">
-    <h2>🛠️ 6 大 AI 工具</h2>
+    <h2>🛠️ 5 个 AI 系统工具</h2>
     <p style="color:#666; font-size:0.9rem; margin-bottom:14px;">点任意一个 → 填表 → 出结果 → 复制发客户</p>
     <div class="systems-grid">
       <div class="system-card" onclick="openTool('sys1')">
         <span class="emoji">🤖</span>
-        <h3>AI 智能体搭建</h3>
-        <p class="desc">输入行业+客户→生成完整 prompt + 工作流 + 定价</p>
-        <span class="price">客单价 ¥500-2000/单</span>
+        <h3>AI 聊天机器人</h3>
+        <p class="desc">输入产品+常见问题→生成 FAQ 自动回复库 + 配置说明</p>
+        <span class="price">可定价 ¥500-2000/单</span>
         <span class="used-badge" id="badge-sys1" style="display:none">已用</span>
       </div>
       <div class="system-card" onclick="openTool('sys2')">
-        <span class="emoji">👤</span>
-        <h3>AI 数字人代运营</h3>
-        <p class="desc">输入产品→生成脚本模板 + 平台方案 + 收费</p>
-        <span class="price">¥1000-3000/月/客户</span>
+        <span class="emoji">📦</span>
+        <h3>AI 商品上架</h3>
+        <p class="desc">输入商品→生成标题/卖点/详情页 + 上架字段清单</p>
+        <span class="price">可定价 ¥300-800/店</span>
         <span class="used-badge" id="badge-sys2" style="display:none">已用</span>
       </div>
       <div class="system-card" onclick="openTool('sys3')">
         <span class="emoji">✍️</span>
-        <h3>AI 公众号代写</h3>
-        <p class="desc">输入主题→生成标题 3 选 1 + 开头 + 大纲</p>
-        <span class="price">¥500-2000/篇</span>
+        <h3>AI 内容生成器</h3>
+        <p class="desc">输入主题+风格→生成标题 3 选 1 + 开头 + 大纲</p>
+        <span class="price">可定价 ¥500-2000/篇</span>
         <span class="used-badge" id="badge-sys3" style="display:none">已用</span>
       </div>
       <div class="system-card" onclick="openTool('sys4')">
         <span class="emoji">📄</span>
-        <h3>AI 简历优化</h3>
-        <p class="desc">粘贴简历→立即评分 + 改写 + 优化建议</p>
-        <span class="price">¥50-200/份 (闲鱼起单最快)</span>
+        <h3>AI 简历优化器</h3>
+        <p class="desc">粘贴简历→评分 + 改写 + 优化建议</p>
+        <span class="price">可定价 ¥50-200/份 (入门最容易起单)</span>
         <span class="used-badge" id="badge-sys4" style="display:none">已用</span>
       </div>
       <div class="system-card" onclick="openTool('sys5')">
-        <span class="emoji">💎</span>
-        <h3>AI 提示词销售</h3>
-        <p class="desc">输入用途→生成 3 套可销售包 + 定价 + 闲鱼挂车文案</p>
-        <span class="price">¥9.9-99/份 (纯被动收入)</span>
+        <span class="emoji">💼</span>
+        <h3>AI 虚拟助理</h3>
+        <p class="desc">输入业务→生成助理 SOP + 任务清单 + 沟通话术</p>
+        <span class="price">可定价 ¥299-999/单</span>
         <span class="used-badge" id="badge-sys5" style="display:none">已用</span>
-      </div>
-      <div class="system-card" onclick="openTool('sys6')">
-        <span class="emoji">💬</span>
-        <h3>AI 客服自动回复</h3>
-        <p class="desc">输入产品+常见问题→生成 FAQ 自动回复库 + 成交话术</p>
-        <span class="price">¥299-999/月/客户 (稳定月收入)</span>
-        <span class="used-badge" id="badge-sys6" style="display:none">已用</span>
       </div>
     </div>
   </div>
@@ -179,7 +172,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
       <h4>我不会用工具怎么办?</h4>
       <div class="answer">
         每个工具只要填 2-3 个空, 点"生成"就出结果. 看不懂就多试几次, 每次出来的内容不一样, 选你能用的那条.
-        不需要懂 AI, 不需要懂编程.
+        不需要懂 AI, 不需要懂编程. 资料包里每个系统都配了中文提示词、英文提示词、交付模板和质检清单, 照着抄就能交付.
       </div>
     </div>
 
@@ -187,8 +180,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
       <h4>我不知道该怎么定价?</h4>
       <div class="answer">
         工具输出里有"定价建议", 直接抄.<br>
-        起步价建议: 第 1-3 单打 5 折, 跑通案例; 第 4-10 单行业平均 70-80%; 10 单后行业平均 100-150%.<br>
-        客单价参考: 简历优化 ¥50-200, 公众号 ¥500-2000, 智能体 ¥500-2000, 数字人月费 ¥1000-3000, 客服自动回复 ¥299-999/月.
+        起步价建议: 第 1-3 单给个体验价, 先跑通 1 单; 第 4-10 单按行业平均 70-80% 报价; 10 单后按行业平均 100-150%.<br>
+        客单价参考 (你自己对客户报的价格): 简历优化 ¥50-200/份, 内容生成 ¥500-2000/篇, 聊天机器人搭建 ¥500-2000/单, 商品上架代运营 ¥300-800/店, 虚拟助理 ¥299-999/单.
       </div>
     </div>
 
@@ -196,10 +189,10 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
       <h4>我没客户怎么办?</h4>
       <div class="answer">
         3 个最易起单的渠道 (按难度排序):<br>
-        1. <strong>闲鱼</strong>: 挂"AI 简历优化 ¥29 起", 闲鱼自带流量, 当天可出单.<br>
+        1. <strong>闲鱼</strong>: 挂"AI 简历优化 ¥29 起", 平台自带流量, 更容易起单.<br>
         2. <strong>朋友圈</strong>: 每天发 1 条, 3 条生活 + 1 条工作, 持续 1 周.<br>
-        3. <strong>小红书</strong>: 发"AI 工具演示"笔记, 评论区钩子引导到私域 (公众号/小红书私信/闲鱼店铺).<br>
-        <strong>不要投广告</strong>, 7 天内跑通 1 单.
+        3. <strong>小红书</strong>: 发"AI 工具演示"笔记, 评论区引导到私域 (公众号/小红书私信/闲鱼店铺).<br>
+        <strong>不要投广告</strong>, 先跑通 1 单再放大.
       </div>
     </div>
 
@@ -216,31 +209,31 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
       <h4>30 天内没拿到第一单怎么办?</h4>
       <div class="answer">
         <strong>我帮你诊断问题在哪.</strong><br>
-        按 AI 向导的路线图做，截图发 lwy907919@gmail.com，我会告诉你卡点在哪里、怎么调整执行方向。
-        不是退款——是你执行、我帮你看清楚路。
+        按 AI 向导的路线图做，截图发 lwy907919@gmail.com，我会告诉你卡点在哪里、怎么调整执行方向。<br>
+        你负责执行，我负责帮你看清楚下一步怎么走。
       </div>
     </div>
 
     <div class="faq-item" onclick="this.classList.toggle('open')">
       <h4>¥35 套餐和 ¥29 套餐区别?</h4>
       <div class="answer">
-        ¥29 (现在): 6 工具 + 教程 + 终身更新.<br>
-        ¥35: 上面所有 + 6 套高级模板 + 20+ 客户案例库 + 5 份合同模板 (可改) + 6 套交付 SOP + 30 天成果承诺.<br>
-        <strong>什么时候升级?</strong> 跑通 1 单后 (7 天内) 升级, 复购率 95%+.
+        ¥29 (现在): 5 个系统在线工具 + 教程 + 终身更新.<br>
+        ¥35 (完整包): 上面所有 + 完整资料包 22 个文件 (每个系统含中文系统提示词 + 英文系统提示词 + 交付模板 + 质检清单) + 19 个话术模板块 + 30 天答疑 + 首次接单诊断.<br>
+        <strong>什么时候升级?</strong> 跑通 1 单后再决定要不要继续.
       </div>
     </div>
   </div>
 
-  <!-- 退款 + 升级 -->
-  <div class="refund-box">
-    <h3>🎯 30 天成果承诺</h3>
-    <p>按向导路线图做，30 天内没拿到第一单 → 我帮你诊断卡点在哪</p>
-    <a href="mailto:lwy907919@gmail.com">📧 联系客服 →</a>
+  <!-- 答疑支持 + 升级 -->
+  <div class="support-box">
+    <h3>🎯 30 天答疑 + 首次接单诊断</h3>
+    <p>按向导路线图做，30 天内还没拿到第一单 → 我帮你诊断卡点在哪</p>
+    <a href="mailto:lwy907919@gmail.com">📧 发邮件给我 →</a>
   </div>
 
   <div class="upgrade-box">
-    <h3>🚀 跑通 1 单后升级 ¥35 套餐</h3>
-    <p style="opacity:0.9;">6 套高级模板 + 20+ 客户案例 + 合同 + 交付 SOP + 30 天成果承诺</p>
+    <h3>🚀 跑通 1 单后升级 ¥35 完整包</h3>
+    <p style="opacity:0.9;">完整资料包 22 个文件 (中文提示词 + 英文提示词 + 交付模板 + 质检清单) + 19 个话术模板块 + 30 天答疑 + 首次接单诊断</p>
     <div class="price">¥35</div>
   </div>
 
@@ -263,18 +256,18 @@ body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft
         <div style="font-weight:700; margin-top:6px;">爱发电</div>
         <div style="font-size:0.8rem; opacity:0.85;">支付宝/微信</div>
       </a>
-      <a href="https://lwy907919-a11y.github.io/ai-money-kit-cn/#payment" style="background:#22c55e; color:white; padding:16px; border-radius:10px; text-align:center; text-decoration:none;">
+      <a href="https://lwy907919-a11y.github.io/ai-money-kit-cn/#payment" target="_blank" style="background:#22c55e; color:white; padding:16px; border-radius:10px; text-align:center; text-decoration:none;">
         <div style="font-size:1.5rem;">📱</div>
         <div style="font-weight:700; margin-top:6px;">支付宝/微信</div>
         <div style="font-size:0.8rem; opacity:0.85;">扫码支付</div>
       </a>
     </div>
-    <p style="color:#999; font-size:0.8rem; margin-top:12px;">付款后 24h 内收到升级资料包 · 终身更新 · 30 天成果承诺</p>
+    <p style="color:#999; font-size:0.8rem; margin-top:12px;">付款后 24h 内收到升级资料包 · 终身更新 · 30 天答疑 + 首次接单诊断</p>
   </div>
 
   <div style="text-align:center; color:#999; font-size:0.85rem; padding:24px 0;">
-    <p>有问题? 看上面 FAQ · 90% 问题都有答案</p>
-    <p style="margin-top:6px;">© 2026 AI Money Kit · 自助式 AI 副业工具包</p>
+    <p>有问题? 看上面 FAQ · 常见问题都有答案</p>
+    <p style="margin-top:6px;">© 2026 AI Money Kit · 自助式 AI 业务工具包</p>
   </div>
 </div>
 
@@ -305,7 +298,7 @@ function markUsed(k) {
 }
 function updateBadges() {
   const u = getUsage();
-  ['sys1','sys2','sys3','sys4','sys5','sys6'].forEach(k => {
+  ['sys1','sys2','sys3','sys4','sys5'].forEach(k => {
     if (u[k]) { const el = document.getElementById('badge-' + k); if (el) el.style.display = 'inline-block'; }
   });
 }
@@ -313,32 +306,36 @@ updateBadges();
 
 const TOOLS = {
   sys1: {
-    title: '🤖 AI 智能体搭建工具',
-    desc: '输入行业+客户→生成完整方案（prompt + 工作流 + 定价）',
+    title: '🤖 AI 聊天机器人工具',
+    desc: '输入产品+常见问题→生成 FAQ 自动回复库 + 配置说明',
     body: `
-      <div class="input-group"><label>行业 (例: 教育, 医美, 餐饮, 电商)</label><input id="i1_industry" placeholder="医美"></div>
-      <div class="input-group"><label>客户类型 (例: B 端医美机构 / C 端学生家长)</label><input id="i1_customer" placeholder="B 端医美机构"></div>
-      <div class="input-group"><label>智能体核心用途</label><input id="i1_purpose" placeholder="客服自动回答 + 销售线索筛选"></div>
-      <button class="btn btn-primary" onclick="runSys1()">🚀 生成方案</button>
+      <div class="input-group"><label>你的产品/服务</label><input id="i1_product" placeholder="AI 简历优化服务"></div>
+      <div class="input-group"><label>客户常问的 3 个问题</label><textarea id="i1_questions" placeholder="1. 多少钱&#10;2. 要多久&#10;3. 能改几次"></textarea></div>
+      <div class="input-group"><label>你的平台</label>
+        <select id="i1_platform">
+          <option>微信/企微</option><option>公众号</option><option>小红书私信</option><option>抖音评论</option><option>网站</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" onclick="runSys1()">🚀 生成回复库</button>
       <div id="o1"></div>
     `
   },
   sys2: {
-    title: '👤 AI 数字人代运营工具',
-    desc: '输入产品→生成脚本模板 + 平台方案 + 收费',
+    title: '📦 AI 商品上架工具',
+    desc: '输入商品→生成标题/卖点/详情页 + 上架字段清单',
     body: `
-      <div class="input-group"><label>行业</label><input id="i2_industry" placeholder="美妆"></div>
-      <div class="input-group"><label>产品/服务</label><input id="i2_product" placeholder="抗衰精华"></div>
-      <div class="input-group"><label>主要平台</label><input id="i2_platform" placeholder="抖音"></div>
-      <button class="btn btn-primary" onclick="runSys2()">🚀 生成方案</button>
+      <div class="input-group"><label>行业/类目</label><input id="i2_industry" placeholder="美妆"></div>
+      <div class="input-group"><label>商品名称</label><input id="i2_product" placeholder="抗衰精华"></div>
+      <div class="input-group"><label>上架平台</label><input id="i2_platform" placeholder="闲鱼"></div>
+      <button class="btn btn-primary" onclick="runSys2()">🚀 生成上架方案</button>
       <div id="o2"></div>
     `
   },
   sys3: {
-    title: '✍️ AI 公众号代写工具',
+    title: '✍️ AI 内容生成器工具',
     desc: '输入主题+风格→生成标题+开头+大纲',
     body: `
-      <div class="input-group"><label>主题</label><input id="i3_topic" placeholder="副业赚钱"></div>
+      <div class="input-group"><label>主题</label><input id="i3_topic" placeholder="简历怎么写"></div>
       <div class="input-group"><label>目标读者</label><input id="i3_audience" placeholder="大学生"></div>
       <div class="input-group"><label>风格</label>
         <select id="i3_style">
@@ -351,7 +348,7 @@ const TOOLS = {
     `
   },
   sys4: {
-    title: '📄 AI 简历优化工具',
+    title: '📄 AI 简历优化器工具',
     desc: '粘贴简历→立即评分 + 改写 + 建议',
     body: `
       <div class="input-group"><label>粘贴简历</label><textarea id="i4_resume" placeholder="张三&#10;2020-2024 某公司市场专员&#10;负责活动策划, 写过 10 篇软文"></textarea></div>
@@ -361,28 +358,14 @@ const TOOLS = {
     `
   },
   sys5: {
-    title: '💎 AI 提示词销售工具',
-    desc: '输入用途→生成 3 套可销售包 + 定价 + 闲鱼挂车文案',
+    title: '💼 AI 虚拟助理工具',
+    desc: '输入业务→生成助理 SOP + 任务清单 + 沟通话术',
     body: `
-      <div class="input-group"><label>用途</label><input id="i5_purpose" placeholder="小红书爆文"></div>
-      <div class="input-group"><label>目标买家</label><input id="i5_buyer" placeholder="美妆博主"></div>
-      <button class="btn btn-primary" onclick="runSys5()">🚀 生成 3 套</button>
+      <div class="input-group"><label>你的业务/客户类型</label><input id="i5_biz" placeholder="医美门店"></div>
+      <div class="input-group"><label>助理要负责的 3 件事</label><textarea id="i5_tasks" placeholder="1. 回咨询&#10;2. 记客户需求&#10;3. 做回访"></textarea></div>
+      <div class="input-group"><label>主要对接渠道</label><input id="i5_channel" placeholder="微信"></div>
+      <button class="btn btn-primary" onclick="runSys5()">🚀 生成助理方案</button>
       <div id="o5"></div>
-    `
-  },
-  sys6: {
-    title: '💬 AI 客服自动回复工具',
-    desc: '输入产品+常见问题→生成 FAQ 自动回复库 + 成交话术',
-    body: `
-      <div class="input-group"><label>你的产品/服务</label><input id="i6_product" placeholder="AI 简历优化服务"></div>
-      <div class="input-group"><label>客户常问的 3 个问题</label><textarea id="i6_questions" placeholder="1. 多少钱&#10;2. 要多久&#10;3. 能改几次"></textarea></div>
-      <div class="input-group"><label>你的平台</label>
-        <select id="i6_platform">
-          <option>微信/企微</option><option>公众号</option><option>小红书私信</option><option>抖音评论</option><option>网站</option>
-        </select>
-      </div>
-      <button class="btn btn-primary" onclick="runSys6()">🚀 生成回复库</button>
-      <div id="o6"></div>
     `
   }
 };
@@ -413,31 +396,31 @@ function copyText(id) {
 }
 
 function runSys1() {
-  const ind = document.getElementById('i1_industry').value.trim() || '通用';
-  const cust = document.getElementById('i1_customer').value.trim() || 'B 端';
-  const pur = document.getElementById('i1_purpose').value.trim() || '客服自动回答';
-  showOutput('o1', `=== 智能体 Prompt (复制到 Coze 扣子) ===\n你是 ${ind} 行业顾问, 服务 ${cust}.\n核心职责:\n1. 回答客户常见问题 (价格/流程/效果/风险)\n2. 收集客户信息 (姓名/联系方式/需求)\n3. 判断意向, 高意向转人工\n4. 预约到店/试听/咨询\n回答规则: 3 句话以内, 不确定就转人工.\n\n=== 工作流设计 ===\n1. 客户进对话 → 主动问候, 询问需求\n2. 识别意图 (咨询/比价/预约/投诉) → 分流\n3. 简单问题直接答 (FAQ 库)\n4. 复杂问题转人工 + 收集联系方式\n5. 每天 18:00 汇总当日对话, 推送销售\n\n=== 定价建议 ===\n- 基础版 ¥500-800/月 (纯客服 + FAQ)\n- 进阶版 ¥1500-2500/月 (+ 销售线索 + 看板)\n- 定制版 ¥5000+ (全流程 + 私有部署)\n首批客户 7 折, 跑通案例后涨价.\n\n💡 下一步: 复制 prompt 到 Coze 扣子, 5 分钟搭出智能体 → 找 1 个 ${cust} 朋友免费测试 → 截图做案例`);
+  const p = document.getElementById('i1_product').value.trim() || '你的产品';
+  const q = document.getElementById('i1_questions').value.trim() || '客户常见问题';
+  const pt = document.getElementById('i1_platform').value;
+  showOutput('o1', `=== ${p} — FAQ 自动回复库 (直接复制配置) ===\n\n问: 多少钱？\n答: ${p}标准收费 ¥XXX (含完整交付清单), 详情私信。\n触发词: 价格/多少钱/收费/费用/贵不贵\n\n问: 要多久？\n答: ${p}一般 1-3 个工作日完成, 特殊情况私信确认。\n触发词: 多久/时间/几天/什么时候\n\n问: 能改吗？\n答: ${p}交付后 7 天内含 2 次调整, 超出部分按 ¥XX/次计。\n触发词: 改/修改/调整\n\n问: 你靠谱吗？\n答: 我做 ${p}有成品可发你看, 需要的话我把交付清单发你。\n触发词: 靠谱/真的假的/有作品吗/作品集\n\n【首次回复话术】\n"你好! 关于 ${p}, 我这边标准收费 ¥XXX, 交付内容会写清楚。你大概什么时候方便, 我们细聊一下需求?"\n\n【成交引导话术】\n"好的, 看来你对 ${p} 有需求。我今天可以先给你一个初步方案, 你看什么时间方便?"\n\n【非工作时间回复】\n"你好! 已收到你的消息, 我会在 XX 点前回复你。如需紧急处理, 可加微信: hzylw123"\n\n【平台配置提示 — ${pt}】\n→ 公众号: 设置→自动回复→关键词→填入上面 FAQ\n→ 微信/企微: 用 Coze 机器人接入, 教程: coze.cn → 创建 Bot → 填入上面 prompt\n→ 小红书私信: 设置→消息自动回复→同 FAQ 库\n→ 网站: 嵌入第三方客服 (如 Intercom / Tidio)\n\n💡 定价参考: 聊天机器人搭建 ¥500-2000/单 (可定价区间, 按你的交付成本调整)\n\n=== 交付清单 (交付时逐项核对) ===\n□ 中文系统提示词 (助理行为规则, 可直接复制)\n□ 英文系统提示词 (客户要英文版时用)\n□ 交付模板 (FAQ 表 + 配置步骤, 按上面给客户)\n□ 质检清单 (每条回复人工过一遍再上线)`);
 }
 
 function runSys2() {
   const ind = document.getElementById('i2_industry').value.trim() || '通用';
-  const prod = document.getElementById('i2_product').value.trim() || '产品';
-  const plat = document.getElementById('i2_platform').value.trim() || '抖音';
-  showOutput('o2', `=== 30 秒钩子脚本 (${plat}) ===\n[0-3s] "用了 3 个月, 我只想说一个字: 绝"\n[3-8s] 展示 ${prod} 真实使用画面\n[8-20s] "以前我[痛点], 现在[改善]"\n[20-30s] "想知道怎么用? 评论区扣 1, 私你"\n\n=== 60 秒痛点解决脚本 ===\n[0-5s] "如果你也是[行业痛点], 这条一定要看完"\n[5-15s] 详细描述痛点, 让观众有共鸣\n[15-30s] 介绍 ${prod} 解决方案 + 真实效果\n[30-50s] 客户证言 2-3 个\n[50-60s] "主页有详细教程, 点赞关注不迷路"\n\n=== 收费方案 (给客户报) ===\n- 基础包 ¥1000/月/账号 (20 条/月, 1 数字人)\n- 标准包 ¥2000/月/账号 (40 条/月, 1 数字人 + 实时响应) ← 客户最常买\n- 旗舰包 ¥3500/月/账号 (60 条/月, 2 数字人 + 投放优化)\n\n💡 下一步: 注册硅基智能/闪剪免费试用 → 用上面的脚本跑 5 条 → 拿数据截图找 ${ind} 老板谈月费`);
+  const prod = document.getElementById('i2_product').value.trim() || '商品';
+  const plat = document.getElementById('i2_platform').value.trim() || '闲鱼';
+  showOutput('o2', `=== 商品标题 3 选 1 (${plat}) ===\n1. ${prod} | ${ind} 场景实测, 现货可发\n2. ${ind}用${prod} | 支持一件代发, 按需组合\n3. ${prod}上新 | ${ind}常见问题一次讲清\n\n=== 5 点卖点 (按这个顺序写) ===\n1. 适用场景: ${ind} 日常/商用都能用\n2. 核心参数: 填 3 个最硬的参数 (规格/材质/容量)\n3. 使用效果: 写客观表现, 不夸大\n4. 交付与售后: 发货时间 / 退换规则 (按平台规则写)\n5. 差异化: 同类里你比别家强在哪一点\n\n=== 详情页结构 (8 段) ===\n1. 首图 3 张 (白底 + 场景 + 细节)\n2. 卖点速览 5 行\n3. 参数表 (可直接抄的字段)\n4. 使用/安装说明\n5. 常见问题 5 条\n6. 售后说明\n7. 搭配推荐\n8. 行动按钮: 立即咨询 / 拍下备注\n\n=== 上架字段清单 (照着填) ===\n标题 / 关键词 5 个 / 类目 / 属性 / 主图 5 张 / 详情图 6 张 / 价格 / 库存 / 发货地 / 运费模板 / 售后设置 / 上架时间 (建议错峰在 19:00-21:00)\n\n=== 定价建议 (可定价区间) ===\n- 引流款 ¥9.9-39 (拉新, 限 1 件)\n- 主推款 ¥59-199 (走量款)\n- 利润款 ¥299-999 (高客单, 搭赠品)\n按你的成本和平台费率倒推, 别低于成本\n\n=== 交付清单 (交付时逐项核对) ===\n□ 中文系统提示词 (标题与卖点生成规则, 可直接复制)\n□ 英文系统提示词 (做英文站或多语种时用)\n□ 交付模板 (详情页 + 上架字段表, 按上面给客户)\n□ 质检清单 (链接/主图/规格/价格/售后 逐项核对)`);
 }
 
 function runSys3() {
   const topic = document.getElementById('i3_topic').value.trim() || '主题';
   const aud = document.getElementById('i3_audience').value.trim() || '读者';
-  const style = document.getElementById('i3_style').value;
+  const style = document.getElementById('i3_style').value || '干货硬核';
   const titles = {
-    '干货硬核': [`${topic}: 5 个被 90% 人忽略的真相`, `从 0 到 1 做 ${topic}, 我总结了这 4 步`, `${aud}必看: 关于${topic}的 7 个实操建议`],
-    '故事软文': [`我做${topic} 3 年, 说点真话`, `${aud}的故事: 从负债到月入 5 万`, `那个辞职做${topic}的女孩, 现在怎么样了`],
+    '干货硬核': [`${topic}: 5 个容易被忽略的实操细节`, `做 ${topic} 的 4 步流程 (附常见坑)`, `${aud}必看: 关于${topic}的 7 个实操建议`],
+    '故事软文': [`我做${topic} 3 年, 说点真话`, `${aud}的一个小故事: 踩过的坑和改法`, `那个从零开始学${topic}的人, 现在怎么样了`],
     '清单体': [`${topic}入门到精通, 3 步走完`, `${aud}必收藏: 5 个${topic}工具`, `做好${topic}的 6 个底层能力`],
-    '争议观点': [`我劝你放弃${topic}, 原因很真实`, `${topic}这行, 90% 的人都被割了`],
-    '案例拆解': [`她靠${topic}月入 5 万, 我拆解了她的方法论`, `从 0 到 1 万粉, 她的${topic}之路`]
+    '争议观点': [`我劝你先别急着做${topic}, 原因很实在`, `${topic}这行, 多数人一开始就做错了方向`],
+    '案例拆解': [`一个${topic}案例拆解: 方法论和流程`, `从 0 开始做${topic}的完整路径拆解`]
   };
-  showOutput('o3', `=== 标题 3 选 1 (${style}) ===\n${titles[style].map((t, i) => `${i+1}. ${t}`).join('\n')}\n\n=== 开头模板 ===\nA. 痛点切入:\n"做了 3 年${topic}, 我见过太多人栽在同一个坑里. 今天说点真心话."\n\nB. 反常识切入:\n"99% 的${aud}都理解错了${topic}, 真相是..."\n\nC. 数据冲击:\n"上个月, 我用这套方法帮 3 个${aud}实现了具体成果. 今天拆给你看."\n\n=== 大纲 (7 段, 总 2200 字) ===\n1. 钩子 + 痛点共鸣 (200 字)\n2. 错误观念 / 常见误区 (300 字)\n3. 核心方法论 1 (500 字)\n4. 核心方法论 2 (500 字)\n5. 真实案例 (400 字)\n6. 行动清单 (200 字)\n7. 引导关注/评论 (100 字)\n\n💡 收费: ¥500-2000/篇, 月稳定 5-10 单 = 月入 ¥2500-20000`);
+  showOutput('o3', `=== 标题 3 选 1 (${style}) ===\n${titles[style].map((t, i) => `${i+1}. ${t}`).join('\n')}\n\n=== 开头模板 ===\nA. 痛点切入:\n"做了 3 年${topic}, 我见过太多人栽在同一个坑里. 今天说点真心话."\n\nB. 反常识切入:\n"很多人理解错了${topic}, 真相是..."\n\nC. 实测切入:\n"这套方法我拿${aud}实测过, 今天把有效的部分拆给你看."\n\n=== 大纲 (7 段, 总 2200 字) ===\n1. 钩子 + 痛点共鸣 (200 字)\n2. 错误观念 / 常见误区 (300 字)\n3. 核心方法论 1 (500 字)\n4. 核心方法论 2 (500 字)\n5. 案例拆解 (400 字, 用你自己的例子)\n6. 行动清单 (200 字)\n7. 引导关注/评论 (100 字)\n\n💡 定价参考: 内容生成 ¥500-2000/篇 (可定价区间, 按你的实际投入调整)\n\n=== 交付清单 (交付时逐项核对) ===\n□ 中文系统提示词 (选题与结构规则, 可直接复制)\n□ 英文系统提示词 (英文渠道/出海时用)\n□ 交付模板 (标题 + 大纲 + 开头, 按上面给客户)\n□ 质检清单 (标题/事实/用词/重复度 逐项核对)`);
 }
 
 function runSys4() {
@@ -455,20 +438,14 @@ function runSys4() {
   imp.push('3. 关键词对齐: 把 ' + t + ' JD 高频词嵌入简历');
   imp.push('4. 删"负责 XX 工作"废话, 改"主导/策划/优化"');
   imp.push('5. 长度: 1 页 (3 年内) / 2 页 (5 年以上)');
-  showOutput('o4', `=== 评分: ${s}/100 ===\n\n⚠️ 主要问题:\n${issues.map((x, i) => `${i+1}. ${x}`).join('\n')}\n\n✅ 改进建议:\n${imp.join('\n')}\n\n=== 优化后示例 ===\n张三 | 5 年${t}经验 | 130-xxxx-xxxx\n\n核心成果:\n- 主导 3 个百万级项目, 总营收 ¥800 万\n- 团队从 3 人扩到 12 人, 0 流失\n- 客户满意度 78% → 95%\n\n工作经历:\n某科技公司 | 高级${t} | 2021-2024\n- 重构运营体系, 月活 10 万 → 35 万 (+250%)\n- 主导上线 5 个新功能, 其中 2 个成为公司主推\n- 带 3 人小组, OKR 完成率 100%\n\n💡 收费: 简历评分 ¥29 / 优化 ¥99-199 / 优化+模拟面试 ¥299-499\n闲鱼挂出当天可出单, 月稳定 50+ 单 = 月入 ¥5000+`);
+  showOutput('o4', `=== 评分: ${s}/100 ===\n\n⚠️ 主要问题:\n${issues.map((x, i) => `${i+1}. ${x}`).join('\n')}\n\n✅ 改进建议:\n${imp.join('\n')}\n\n=== 优化后示例 (占位数据, 记得换成客户自己的真实信息) ===\n张三 | 5 年${t}经验 | 130-xxxx-xxxx\n\n核心成果:\n- 主导 3 个重点项目, 总营收 ¥800 万\n- 团队从 3 人扩到 12 人, 交付节奏稳定\n- 老客转介绍比例明显提升\n\n工作经历:\n某科技公司 | 高级${t} | 2021-2024\n- 重构运营体系, 月活 10 万 → 35 万 (+250%)\n- 主导上线 5 个新功能, 其中 2 个成为公司主推\n- 带 3 人小组, OKR 完成率 100%\n\n💡 定价参考: 简历评分 ¥29 / 优化 ¥99-199 / 优化+模拟面试 ¥299-499 (可定价区间)\n闲鱼挂出更容易起单, 先跑通 1 单再往上加价\n\n=== 交付清单 (交付时逐项核对) ===\n□ 中文系统提示词 (评分与改写规则, 可直接复制)\n□ 英文系统提示词 (英文简历时用)\n□ 交付模板 (评分表 + 改写稿, 按上面给客户)\n□ 质检清单 (事实/数字/错别字/隐私 逐项核对)`);
 }
 
 function runSys5() {
-  const p = document.getElementById('i5_purpose').value.trim() || '用途';
-  const b = document.getElementById('i5_buyer').value.trim() || '买家';
-  showOutput('o5', `=== 入门包 ¥9.9 ===\n${p} 基础 5 件套: 通用模板 + 3 风格变体 + 简易说明\n目标客户: 第一次买, 试试看\n转化率: 15-25%\n\n=== 爆款包 ¥29-49 ===\n${p} 进阶 15 件套:\n- 5 细分场景 prompt\n- 5 钩子型 prompt\n- 5 转化型 prompt\n- 配套发布模板 (小红书/抖音/朋友圈)\n- 30 天答疑\n目标客户: 认真做的, 复购率最高\n转化率: 40-60%\n\n=== 商业包 ¥99-199 ===\n${p} 商业级 30 件套:\n- 20 细分场景\n- 5 行业定制\n- SOP + 数据追踪\n- 60 天持续更新\n- 90 天新增 10 套\n目标客户: 团队/MCN/批量做号\n转化率: 5-10% 但客单高\n\n=== 闲鱼挂车文案 (直接抄) ===\n标题: "AI 提示词包 | ${p} 30 件套 | 9.9 起 | 持续更新"\n价格: ¥9.9 / ¥29 / ¥99 三档\n描述: 直接复制上面 3 个包内容 + 配图\n\n💡 1 个包卖 100 份 = ¥990-9900, 纯被动收入`);
-}
-
-function runSys6() {
-  const p = document.getElementById('i6_product').value.trim() || '产品';
-  const q = document.getElementById('i6_questions').value.trim() || '常见问题';
-  const pt = document.getElementById('i6_platform').value;
-  showOutput('o6', `=== ${p} — AI 客服自动回复配置 ===\n\n【FAQ 自动回复库（直接复制配置）】\n\n问: 多少钱？\n答: ${p}标准收费 ¥XXX（含完整交付），详情私信。\n触发词: 价格/多少钱/收费/费用/贵不贵\n\n问: 要多久？\n答: ${p}一般 1-3 个工作日完成，特殊情况私信确认。\n触发词: 多久/时间/几天/什么时候/急不急\n\n问: 能改吗？\n答: ${p}交付后 7 天内免费修改 2 次，超过按 ¥XX/次计。\n触发词: 改/修改/调整/不满意\n\n问: 你靠谱吗？\n答: 我做 ${p}已经 X 个月，累计服务 XX+ 客户，有成品可发你看。\n触发词: 靠谱/真的假的/有案例吗/作品集\n\n【首次回复话术（客户刚开口时用）】\n"你好！关于 ${p}，我这边标准收费 ¥XXX，全程透明，不满意可调整。你大概什么时候方便，我们细聊一下需求？"\n\n【成交引导话术（客户表露兴趣时用）】\n"好的，看来你对 ${p} 有需求。我这边今天可以给你出一个初步方案，你看 XX 时候方便吗？或者我先把报价单发你参考？"\n\n【非工作时间回复】\n"你好！已收到你的消息，我会在 XX 点前回复你。如需紧急处理，可加微信: hzylw123"\n\n【平台配置提示 — ${pt}】\n→ 公众号: 设置→自动回复→关键词→填入上面 FAQ\n→ 微信/企微: 用 Coze 机器人接入，教程: coze.cn → 创建 Bot → 填入上面 prompt\n→ 小红书私信: 设置→消息自动回复→同 FAQ 库\n→ 网站: 嵌入第三方客服（如 Intercom / Tidio）\n\n💡 1 个客户 ¥300/月 × 10 个客户 = ¥3000/月被动收入`);
+  const biz = document.getElementById('i5_biz').value.trim() || '你的业务';
+  const tasks = document.getElementById('i5_tasks').value.trim() || '回咨询/记需求/做回访';
+  const ch = document.getElementById('i5_channel').value.trim() || '微信';
+  showOutput('o5', `=== ${biz} — 虚拟助理方案 ===\n\n【服务定位 (先定这个)】\n- 助理职责范围: ${tasks}\n- 不做什么: 写清楚边界, 避免超纲\n- 客户看到的名字: 给一个固定称呼, 便于建立信任\n\n【每日工作流 SOP】\n09:00 汇总昨日待办 + 今日客户消息, 按紧急度排序\n10:00-12:00 回复咨询 (套用下面话术)\n14:00-18:00 处理交付与记录 (表格留痕)\n18:00 输出日报: 今天做了什么 + 明天要跟谁\n\n【常见任务清单 (照着做)】\n□ 客户消息分类 (咨询/报价/催单/售后)\n□ 常见问题整理成 FAQ, 每周更新一次\n□ 报价按你的模板出, 不临场改价\n□ 每单留一条记录 (客户/需求/报价/结果)\n\n【客户沟通话术 (复制用)】\n首次回应: "你好, 我是${biz}的助理, 负责${tasks}。你的需求我先记下来, X 小时内给你明确答复。"\n报价: "按你的需求属于 [范围], 这部分报价 ¥XXX, 包含 [交付内容]。你确认后我开始, 有问题我们再调。"\n催单: "你的单子我已排进 [日期] 的计划, 当天会同步进度。需要提前的话我帮你调整优先级。"\n转人工: "这个问题需要更专业的人确认, 我已经把信息转给对应同事, X 小时内会有人联系你。"\n\n【交接与记录】\n- 主渠道: ${ch}, 工具只用你已经在用的那一个\n- 每条客户信息按客户名归档\n- 交接给真人时附一句: 客户要什么 / 已经说过什么 / 下一步做什么\n\n【报价档位 (可定价区间)】\n- 体验档 ¥299-499 (单次 1 件事, 当场出结果)\n- 标准档 ¥800-1500 (按天/按周, 含日报)\n- 定制档 ¥2000+ (长期流程 + 交接文档)\n按你的实际工时和交付范围定, 先跑通 1 单再调\n\n=== 交付清单 (交付时逐项核对) ===\n□ 中文系统提示词 (助理行为规则, 可直接复制)\n□ 英文系统提示词 (跨语种客户时用)\n□ 交付模板 (SOP + 任务清单 + 日报表, 按上面给客户)\n□ 质检清单 (每条回复人工过一遍再发出)`);
 }
 </script>
 </body>
